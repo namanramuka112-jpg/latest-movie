@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE KING</title>
+  <style>
+    body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+    header {
+            background-color: #111111;
+            color: #ffffff;
+            padding: 20px;
+        }
+    nav {
+      background: #1565c0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    footer {
+            background-color: #111111;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #2e7d32;
+            transform: scale(1.08);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+    button:hover {
+      background: #08306b;
+    }
+  </style>
+</head>
+<body style="background:#b00000;">
+
+  <header style="display:flex;align-items:center;justify-content:center;gap:15px;">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616554.png" alt="Crown Logo" style="width:60px;height:60px;">
+    <div>
+        <h1 style="margin:0;">THE KING</h1>
+        <p style="margin:0;">Latest Movies & Entertainment</p>
+    </div>
+</header>
+
+<section id="auth" style="padding:40px;display:flex;justify-content:center;gap:30px;flex-wrap:wrap;">
+  <div style="background:#111;border-radius:12px;padding:25px;width:280px;box-shadow:0 10px 25px rgba(0,0,0,0.5);">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" style="width:100%;padding:10px;margin:8px 0;border-radius:6px;border:none;">
+    <input type="password" placeholder="Password" style="width:100%;padding:10px;margin:8px 0;border-radius:6px;border:none;">
+    <button style="width:100%;">Login</button>
+  </div>
+  <div style="background:#111;border-radius:12px;padding:25px;width:280px;box-shadow:0 10px 25px rgba(0,0,0,0.5);">
+    <h2>Sign Up</h2>
+    <p style="font-size:14px;">Contact: <a href="mailto:namanramauka@gmail.com" style="color:#4CAF50;">namanramauka@gmail.com</a></p>
+    <input type="text" placeholder="Username" style="width:100%;padding:10px;margin:8px 0;border-radius:6px;border:none;">
+    <input type="email" placeholder="Email" style="width:100%;padding:10px;margin:8px 0;border-radius:6px;border:none;">
+    <input type="password" placeholder="Password" style="width:100%;padding:10px;margin:8px 0;border-radius:6px;border:none;">
+    <button style="width:100%;" onclick="showRegisterMessage()">Create Account</button>
+  </div>
+</section>
+
+<section id="movie-detail" style="padding:40px;background:#000;color:#fff;">
+  <h2 style="text-align:center;">🎬 Movie Details</h2>
+  <div style="max-width:900px;margin:20px auto;display:flex;flex-wrap:wrap;gap:30px;background:#111;padding:25px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.6);">
+    <img src="https://via.placeholder.com/300x420" alt="Movie Poster" style="border-radius:12px;">
+    <div style="flex:1;">
+      <h3>Movie Title</h3>
+      <p><strong>Genre:</strong> Action / Drama</p>
+      <p><strong>Release Year:</strong> 2026</p>
+      <p><strong>Rating:</strong> ⭐⭐⭐⭐☆</p>
+      <p><strong>Description:</strong><br>
+      This is a sample movie description. You can write the full story of the movie here. Explain the plot, characters, and why people should watch it.</p>
+      <br>
+      <button onclick="window.open('https://www.youtube.com/results?search_query=movie+trailer','_blank')">▶️ Watch Trailer</button>
+    </div>
+  </div>
+</section>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#trending">Trending</a>
+    <a href="#movies">Movies</a>
+    <a href="#contact">Contact</a>
+    <div style="margin-left:20px;">
+      <input id="searchInput" type="text" placeholder="Type a movie name to search..." style="padding:6px 10px;border-radius:6px;border:none;" onkeyup="searchMovies()" />
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card" id="home">
+      <h2>Home</h2>
+      <p>Hello! This is my website. I created it myself.</p>
+      <button>Learn More</button>
+    </div>
+
+    <div class="card" id="about">
+      <h2>About Me</h2>
+      <p>Write about yourself, your school, or your work here.</p>
+    </div>
+
+    <div class="card" id="contact">
+      <h2>Contact</h2>
+      <p>Email: example@email.com</p>
+      <p>Phone: +000 000 0000</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 My Website | All Rights Reserved</p>
+  </footer>
+
+<section id="trending" style="padding:40px;background:#0b3d91;color:white;">
+  <h2 style="text-align:center;">🔥 Trending Movies</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1100px;margin:20px auto;">
+
+    <div style="background:#111;color:#fff;border-radius:12px;padding:15px;text-align:center;">
+      <img src="https://via.placeholder.com/200x280" style="width:100%;border-radius:10px;">
+      <h3>Trending Movie 1</h3>
+      <p>⭐ 4.8</p>
+      <button onclick="window.open('https://www.youtube.com/results?search_query=latest+movie+trailer','_blank')">Watch Now</button>
+    </div>
+
+    <div style="background:#111;color:#fff;border-radius:12px;padding:15px;text-align:center;">
+      <img src="https://via.placeholder.com/200x280" style="width:100%;border-radius:10px;">
+      <h3>Trending Movie 2</h3>
+      <p>⭐ 4.7</p>
+      <button onclick="window.open('https://www.youtube.com/results?search_query=latest+movie+trailer','_blank')">Watch Now</button>
+    </div>
+
+    <div style="background:#111;color:#fff;border-radius:12px;padding:15px;text-align:center;">
+      <img src="https://via.placeholder.com/200x280" style="width:100%;border-radius:10px;">
+      <h3>Trending Movie 3</h3>
+      <p>⭐ 4.6</p>
+      <button onclick="window.open('https://www.youtube.com/results?search_query=latest+movie+trailer','_blank')">Watch Now</button>
+    </div>
+
+    <div style="background:#111;color:#fff;border-radius:12px;padding:15px;text-align:center;">
+      <img src="https://via.placeholder.com/200x280" style="width:100%;border-radius:10px;">
+      <h3>Trending Movie 4</h3>
+      <p>⭐ 4.5</p>
+      <button onclick="window.open('https://www.youtube.com/results?search_query=latest+movie+trailer','_blank')">Watch Now</button>
+    </div>
+
+    <div style="background:#111;color:#fff;border-radius:12px;padding:15px;text-align:center;">
+      <img src="https://via.placeholder.com/200x280" style="width:100%;border-radius:10px;">
+      <h3>Trending Movie 5</h3>
+      <p>⭐ 4.4</p>
+      <button onclick="window.open('https://www.youtube.com/results?search_query=latest+movie+trailer','_blank')">Watch Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" style="padding:40px;background:#000;color:#fff;">
+  <h2 style="text-align:center;">📞 Contact Us</h2>
+  <div style="max-width:600px;margin:20px auto;background:#111;padding:25px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.5);">
+    <p><strong>Email:</strong> <a href="mailto:namanramauka@gmail.com" style="color:#4CAF50;">namanramauka@gmail.com</a></p>
+    <p><strong>Website:</strong> THE KING</p>
+    <p><strong>Message:</strong></p>
+    <textarea placeholder="Write your message here..." style="width:100%;height:100px;padding:10px;border-radius:6px;border:none;"></textarea>
+    <br><br>
+    <button style="width:100%;">Send Message</button>
+  </div>
+</section>
+
+<script>
+  function searchMovies() {
+    const input = document.getElementById('searchInput').value.toLowerCase();
+    const cards = document.querySelectorAll('h3');
+    cards.forEach(title => {
+      const card = title.closest('div');
+      if (title.innerText.toLowerCase().includes(input)) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+function showRegisterMessage() {
+  alert('✅ Registration Successful!
+📸 Please take a screenshot for your records.');
+}
+</script>
+</body>
+</html>
